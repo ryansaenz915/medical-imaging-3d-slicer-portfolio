@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medical-imaging-3d-slicer-portfolio"
+version = "0.1.0"
+description = "3D Slicer-compatible medical imaging portfolio for AI research asset workflows."
+requires-python = ">=3.10"
+authors = [{ name = "Portfolio Maintainer" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
